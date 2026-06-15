@@ -1,0 +1,32 @@
+# ============================================
+# Task B5 — Question Generation API
+# Dependencies
+# ============================================
+
+# --- Core Framework ---
+fastapi==0.115.12
+uvicorn[standard]==0.34.3
+pydantic==2.11.3
+pydantic-settings==2.9.1
+python-dotenv==1.1.0
+
+# --- AI / LLM Integration ---
+google-generativeai==0.8.5
+
+# --- Rate Limiting ---
+slowapi==0.1.9
+
+# --- HTTP Client (async) ---
+httpx==0.28.1
+
+# --- Security ---
+python-multipart==0.0.20
+
+# --- Testing ---
+pytest==8.4.1
+pytest-asyncio==1.0.0
+pytest-cov==6.2.1
+httpx==0.28.1
+
+# --- Logging ---
+structlog==25.4.0
